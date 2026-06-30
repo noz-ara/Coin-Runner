@@ -1,4 +1,4 @@
-﻿# Coin-Runner
+﻿
 # Coin Runner
 
 A 3D endless runner game developed with Unity and C#.
